@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://dnw0cd36ihi51"]
+
+[node name="Ratito-room" type="TileMap"]
+format = 2

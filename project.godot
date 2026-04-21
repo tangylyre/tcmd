@@ -19,6 +19,8 @@ config/windows_native_icon="res://icon.ico"
 [autoload]
 
 LevelManager="*res://00_globals/globalLevelManager.gd"
+DialogueManager="*res://addons/addons/dialogue_manager/dialogue_manager.gd"
+PlayerManager="*res://00_globals/global_player_manager.gd"
 
 [display]
 
@@ -32,6 +34,10 @@ window/stretch/mode="viewport"
 
 version_control/plugin_name="GitPlugin"
 version_control/autoload_on_startup=true
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/addons/dialogue_manager/plugin.cfg")
 
 [input]
 

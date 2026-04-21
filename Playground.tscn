@@ -1,10 +1,11 @@
-[gd_scene load_steps=6 format=3 uid="uid://n0bbf80oq4xv"]
+[gd_scene load_steps=7 format=3 uid="uid://n0bbf80oq4xv"]
 
 [ext_resource type="PackedScene" uid="uid://cpdcjcr0kj41d" path="res://player/player.tscn" id="1_e0uby"]
 [ext_resource type="PackedScene" uid="uid://bnb4rolsln4cn" path="res://tile_maps/ratito_room.tscn" id="2_uhhdf"]
 [ext_resource type="Script" path="res://tile_maps/LevelTileMap.gd" id="3_8prp3"]
 [ext_resource type="PackedScene" uid="uid://bx6kq748msyj4" path="res://npc.tscn" id="3_mcgvn"]
 [ext_resource type="PackedScene" uid="uid://5y7ru7neyvqr" path="res://player/tutorial_assets/plant.tscn" id="4_6e701"]
+[ext_resource type="PackedScene" uid="uid://fhx6bcymguv2" path="res://enemies/slime/slime.tscn" id="6_m4yyo"]
 
 [node name="Playground" type="Node2D"]
 y_sort_enabled = true
@@ -28,3 +29,6 @@ position = Vector2(350, 114)
 
 [node name="Plant3" parent="." instance=ExtResource("4_6e701")]
 position = Vector2(363, 211)
+
+[node name="Slime" parent="." instance=ExtResource("6_m4yyo")]
+position = Vector2(132, 203)
